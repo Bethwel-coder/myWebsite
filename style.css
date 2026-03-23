@@ -1,0 +1,38 @@
+/* Base styles (all screens) */
+.pageContents {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background-color: lightsalmon;
+}
+    
+
+/* Desktop — links side by side */
+@media (min-width: 481px) {
+    .pageContents {
+        flex-direction: row;
+        justify-content: space-around;
+        border: 5px;
+    }
+}
+
+/* Mobile — links stacked vertically */
+@media (max-width: 480px) {
+    .pageContents {
+        flex-direction: column;
+        flex-wrap: wrap-reverse;
+        border: 5px;
+    }
+}
+
+.pageContents a {
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;       /* makes the whole area clickable */
+    color: black;
+}
+
+.pageContents a:hover {
+    background-color: salmon;
+}
